@@ -1,0 +1,324 @@
+dialog.ledger-dialog {
+  --paper: #f9faf5;
+  --navy: #122e4b;
+  --ink: #164bb8;
+  --line: #b3c4d3;
+  --muted: #516579;
+  --danger: #a03934;
+  --grid: #7597c11e;
+  --shade: 0.38;
+  --pad: 24px;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  background: var(--paper);
+  color: var(--navy);
+  width: min(520px, calc(100vw - 24px));
+  max-width: none;
+  max-height: 85dvh;
+  box-sizing: border-box;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow:
+    0 24px 68px #091d3630,
+    0 6px 18px #091d3624,
+    0 1px 3px #091d361c;
+  font:
+    400 14px/1.5 LedgerGeist,
+    sans-serif;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.ledger-dialog[data-dark="true"] {
+  color-scheme: dark;
+  --paper: #192733;
+  --navy: #eef3f7;
+  --ink: #9bc0ff;
+  --muted: #b2c4d3;
+  --line: #4b6071;
+  --danger: #ffaaa0;
+  --grid: #92b4d018;
+  --blue: #233c58 !important;
+  --yellow: #776122 !important;
+}
+.ledger-dialog::backdrop {
+  background: rgb(18 46 75 / var(--shade, 0.38));
+  backdrop-filter: blur(6px);
+}
+.ledger-dialog * {
+  box-sizing: border-box;
+}
+.ledger-dialog form {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(85dvh - 2px);
+}
+.ledger-dialog .ld-head {
+  position: relative;
+  padding: var(--pad) 58px 18px var(--pad);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 16px 16px;
+  border-bottom: 1px solid var(--line);
+  overflow: auto;
+  max-height: 32dvh;
+  flex-shrink: 0;
+}
+.ld-meta,
+.ld-count {
+  font:
+    500 12px/1.4 LedgerMono,
+    monospace;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+}
+.ld-meta span {
+  color: var(--muted);
+}
+.ledger-dialog svg {
+  flex-shrink: 0;
+}
+.ledger-dialog h2 {
+  font:
+    600 26px/1.14 LedgerSpace,
+    sans-serif;
+  letter-spacing: -0.035em;
+  color: inherit;
+  margin: 12px 0 0;
+  text-transform: none;
+}
+.ld-sub {
+  margin-top: 5px;
+  color: var(--muted);
+}
+.ledger-dialog button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border-radius: 7px;
+  min-height: 42px;
+  padding: 8px 15px;
+  line-height: 1.3;
+  color: var(--navy);
+}
+.ledger-dialog button:hover {
+  background: var(--blue);
+  color: var(--navy);
+}
+.ledger-dialog .ld-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  min-height: 40px;
+  background: none;
+  border: none;
+  padding: 0;
+}
+.ld-body {
+  padding: var(--pad);
+  overflow: auto;
+  overscroll-behavior: contain;
+  min-height: 0;
+  scrollbar-gutter: auto;
+}
+#ld-message,
+.ledger-dialog tbody {
+  white-space: pre-wrap;
+}
+.ledger-dialog input {
+  width: 100%;
+  margin-top: 14px;
+  font:
+    500 15px LedgerMono,
+    monospace;
+  min-height: 44px;
+  color: var(--navy);
+}
+.ld-body:focus-visible,
+.ledger-dialog :focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -3px;
+}
+.ld-count {
+  margin-bottom: 12px;
+}
+.ledger-dialog table {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 100%;
+  margin: 0;
+  text-align: left;
+}
+.ledger-dialog :is(th, td) {
+  padding: 12px 6px;
+  text-align: left;
+  height: auto;
+  vertical-align: top;
+  white-space: pre-wrap;
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 65%, transparent);
+}
+.ledger-dialog th:first-child {
+  width: 38%;
+  padding-left: 0;
+}
+.ledger-dialog th:nth-child(2) {
+  width: 28%;
+}
+.ledger-dialog :is(td, th):last-child {
+  position: relative;
+  padding-left: 21px;
+  padding-right: 0;
+}
+.ledger-dialog td svg {
+  position: absolute;
+  left: 0;
+  top: 15px;
+  color: var(--muted);
+}
+.ledger-dialog thead th {
+  font:
+    500 11px/1.4 LedgerMono,
+    monospace;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding-block: 8px;
+  border-block: 1px solid var(--line);
+}
+.ledger-dialog tbody th {
+  font:
+    500 13px/1.5 LedgerGeist,
+    sans-serif;
+}
+.ledger-dialog td {
+  font:
+    500 13px/1.55 LedgerMono,
+    monospace;
+  color: var(--muted);
+}
+.ledger-dialog .ld-mark {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  color: var(--navy);
+  isolation: isolate;
+}
+.ld-mark::before {
+  content: "";
+  position: absolute;
+  inset: 0 -3px 0;
+  z-index: -1;
+  background: repeating-linear-gradient(
+    transparent 0 0.08em,
+    var(--yellow) 0.13em 1.39em,
+    transparent 1.48em 1.55em
+  );
+  opacity: 0.72;
+  transform: scaleX(var(--stroke, 1)) skewY(-1deg);
+  transform-origin: left;
+  clip-path: polygon(
+    1% 9%,
+    26% 4%,
+    65% 6%,
+    98% 0,
+    100% 86%,
+    94% 92%,
+    56% 94%,
+    22% 100%,
+    0 93%,
+    2% 67%
+  );
+}
+.ld-warning,
+.ld-error {
+  display: flex;
+  gap: 9px;
+  font-size: 13px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--ink);
+  background: var(--blue);
+  margin-bottom: 14px;
+}
+.ld-error {
+  margin: 0 var(--pad) 10px;
+  overflow: auto;
+  color: var(--danger);
+  border-color: currentColor;
+  max-height: 15dvh;
+}
+.ld-actions {
+  border-top: 1px solid var(--line);
+  padding: 16px var(--pad);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.ledger-dialog .ld-primary {
+  background: var(--ink);
+  border-color: transparent;
+  color: var(--paper);
+}
+.ledger-dialog[data-danger="true"] .ld-primary {
+  background: var(--danger);
+}
+.ledger-dialog:is([data-kind="error"], [data-danger="true"]) .ld-meta {
+  color: var(--danger);
+}
+.ledger-dialog .ld-primary:hover {
+  filter: brightness(0.92);
+  color: var(--paper);
+}
+.ledger-dialog :disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+@media (max-width: 420px), (max-height: 500px) {
+  dialog.ledger-dialog {
+    --pad: 15px;
+  }
+  .ledger-dialog .ld-head {
+    padding-bottom: 12px;
+  }
+  .ledger-dialog h2 {
+    font-size: 22px;
+    margin-top: 7px;
+  }
+  .ledger-dialog .ld-close {
+    top: 5px;
+    right: 6px;
+  }
+  .ld-actions {
+    gap: 7px;
+    padding-block: 11px;
+  }
+  .ld-actions button {
+    padding-inline: 9px;
+    font-size: 13px;
+    flex: auto;
+  }
+  .ledger-dialog tbody :is(td, th) {
+    font-size: 12px;
+  }
+  .ledger-dialog :is(td, th):last-child {
+    padding-left: 14px;
+  }
+  .ledger-dialog td svg {
+    width: 11px;
+  }
+}
+.ld-empty {
+  font-size: 13px;
+  opacity: 0.78;
+}

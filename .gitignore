@@ -1,0 +1,7 @@
+node_modules
+dist
+*.private.*
+.npmrc
+public/local
+.env*
+!.env.example

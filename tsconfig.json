@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "strict": true, "noEmit": true, "skipLibCheck": true, "target": "esnext",
+    "moduleResolution": "bundler", "module": "esnext", "jsx": "react-jsx",
+    "allowJs": true, "types": ["vite/client","node"]
+  },
+  "include": ["*.ts", "*.tsx"]
+}
