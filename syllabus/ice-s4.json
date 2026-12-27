@@ -1,0 +1,702 @@
+{
+  "ICPC16": {
+    "title": "Microprocessors and Microcontrollers",
+    "pdfPages": [
+      53,
+      54
+    ],
+    "prerequisite": "ICPC15",
+    "objectives": [
+      "CLO1 To introduce the architecture of 8, 16 and 32-bit microprocessor and microcontroller.",
+      "CLO2 To impart microcontroller programming skills in students.",
+      "CLO3 To familiarize the students with data transfer and interrupt services.",
+      "CLO4 To Familiarize the students with communication protocols for peripheral interfacing."
+    ],
+    "outcomes": [
+      "On completion of this course, the students will be able to,",
+      "CO1 Understand the various functional blocks of microprocessor and microcontrollers.",
+      "CO2 Understand and write the assembly and C language programs.",
+      "CO3 Interface the peripherals with microprocessors and microcontrollers.",
+      "CO4 Design and develop microcontroller-based applications."
+    ],
+    "references": [
+      "1. Ramesh Gaonkar, Microprocessor Architecture, Programming and Applications with the 8085 6th Edition, Penram International Publishing (India) pvt. Ltd. 2013",
+      "2. Douglas V. Hall, Microprocessors and Interfacing-Programming and Hardware, McGraw Hill Education, 3rd Edition, 1 July 2017",
+      "3. Kenneth J. Ayala, The 8051 Micro controller, Thomson Delmar Learning, 3rd Edition, 2004",
+      "4. John H Davies, MSP430 Microcontroller Basics, Newnes, 1st Edition, 2010",
+      "5. Jonathan W Valvano, Embedded Microcomputer Systems: Real Time Interfacing, CENGAGE Learning Custom Publishing, 3rd Edition, 2010"
+    ],
+    "sections": [
+      {
+        "name": "Processor architecture",
+        "text": "Introduction to computer architecture and organization, Architecture of 8-bit, 16-bit, 32-bit and 64-bit microprocessors, CISC/RISC design philosophy, bus configurations, CPU module. Embedded system overview.",
+        "topics": [
+          "Computer organisation and embedded systems",
+          "8-, 16-, 32- and 64-bit architectures",
+          "CISC and RISC",
+          "Bus configurations and CPU modules"
+        ]
+      },
+      {
+        "name": "Embedded programming",
+        "text": "Introduction to embedded C and assembly language, instruction set of a typical 8-bit and 16-bit microprocessor, subroutines and stacks, energy efficient ultra-low power modes, programming exercises.",
+        "topics": [
+          "Embedded C and assembly",
+          "8-bit and 16-bit instruction sets",
+          "Subroutines and stacks",
+          "Ultra-low-power programming exercises"
+        ]
+      },
+      {
+        "name": "Memory and peripherals",
+        "text": "Timing diagrams, Memory families, Flash Vs FRAM, on-chip peripherals- working with IO ports, ADC, comparators, timers, PWM, Watchdog, Low power modes.",
+        "topics": [
+          "Timing diagrams",
+          "Memory families, Flash and FRAM",
+          "I/O ports, ADC and comparators",
+          "Timers, PWM and watchdogs",
+          "Low-power modes"
+        ]
+      },
+      {
+        "name": "Microcontroller design",
+        "text": "Architectures of 8 and 16-bit Microcontrollers, comparison, programming exercises, applications of energy efficient systems.",
+        "topics": [
+          "8-bit and 16-bit controller comparison",
+          "Programming and energy-efficient applications"
+        ]
+      },
+      {
+        "name": "Communication and interfacing",
+        "text": "Serial and parallel data transfer schemes, interrupts and interrupt service procedure. Internal peripherals of microcontrollers – SPI, I2C UART, USB and DNA. Interfacing with RTC, EEPROM and DAC.",
+        "topics": [
+          "Serial and parallel transfer",
+          "Interrupts and service routines",
+          "SPI, I²C, UART and USB",
+          "RTC, EEPROM and DAC interfacing"
+        ]
+      }
+    ],
+    "note": "The source also lists “DNA” under peripherals. Confirm that term with your instructor."
+  },
+  "ICPC17": {
+    "title": "Industrial Instrumentation",
+    "pdfPages": [
+      55,
+      56
+    ],
+    "prerequisite": "ICPC14",
+    "objectives": [
+      "CLO1 To expose the students to the importance of process variable measurements.",
+      "CLO2 To expose the students to various measurement techniques used for the measurement oftemperature, flow, pressure and level in process industries.",
+      "CLO3 Make the students how to select and maintain the performance of new technology flow instruments.",
+      "CLO4 To make the students knowledgeable in the design, installation and troubleshooting of processinstruments."
+    ],
+    "outcomes": [
+      "On completion of this course, the students will be able to,",
+      "CO1 Explain the basic principles of instruments used for measuring temperature, pressure, flow and level in process industries.",
+      "CO2 Identify a suitable measuring instrument for an application.",
+      "CO3 Design signal condition and compensation circuits for temperature and pressure measuring instruments.",
+      "CO4 Trouble shoot and maintain temperature, flow, pressure and level measuring devices for a specific process."
+    ],
+    "references": [
+      "1. Ernest O. Doebelin and Dhanesh N. Manik, Measurement Systems, McGraw Hill Education, 6th Edition, 2011",
+      "2. B.G. Liptak, Process Measurement and Analysis, CRC Press, 4th Edition, 2003",
+      "3. Patranabis D, Principles of Industrial Instrumentation, Tata McGraw Hill, 3rd Edition, 2010",
+      "4. B.E. Noltingk, Instrumentation Reference Book, Butterworth Heinemann, 2nd Edition, 1995",
+      "5. Douglas M. Considine, Process / Industrial Instruments and Controls Handbook, McGraw Hill,Singapore, 5th Edition, 1999",
+      "6. Andrew W.G, Applied Instrumentation in Process Industries – A survey, Vol I and Vol II, Gulf Publishing Company, Houston, 2001",
+      "7. Spitzer D. W., Industrial Flow measurement, ISA press, 3rd Edition, 2005",
+      "8. Tony R. Kuphaldt, Lessons in Industrial Instrumentation, Version 2.02, Samurai Media Limited, April 2014",
+      "9. Alok Baura, Fundamentals of Industrial Instrumentation, Wiley India Pvt. Ltd, 2011"
+    ],
+    "sections": [
+      {
+        "name": "Temperature",
+        "text": "Temperature measurement: Introduction to temperature measurements, Thermocouple, Resistance Temperature Detector, Thermistor and its measuring circuits, Radiation pyrometers and thermal imaging.",
+        "topics": [
+          "Thermocouples",
+          "RTDs and thermistors",
+          "Measuring circuits",
+          "Radiation pyrometers and thermal imaging"
+        ]
+      },
+      {
+        "name": "Pressure",
+        "text": "Pressure measurement: Introduction, definition and units, Mechanical, Electro-mechanical and electronic pressure measuring instruments. Low pressure measurement, Transmitter definition types, I/P and P/I Converters.",
+        "topics": [
+          "Pressure definitions and units",
+          "Mechanical, electromechanical and electronic gauges",
+          "Low-pressure measurement",
+          "Transmitters and I/P and P/I converters"
+        ]
+      },
+      {
+        "name": "Level",
+        "text": "Level measurement: Introduction, Differential pressure level detectors, Capacitance level sensor, Ultrasonic level detectors and Radar level transmitters and gauges.",
+        "topics": [
+          "Differential pressure detectors",
+          "Capacitive and ultrasonic sensors",
+          "Radar transmitters and gauges"
+        ]
+      },
+      {
+        "name": "Flow meters",
+        "text": "Flow measurement: Introduction, definition and units, classification of flow meters, differential pressure and variable area flow meters, Positive displacement flow meters, Electro Magnetic flow meters.",
+        "topics": [
+          "Flow units and classification",
+          "Differential pressure and variable area",
+          "Positive displacement and electromagnetic meters"
+        ]
+      },
+      {
+        "name": "Flow techniques",
+        "text": "Flow measurement: Hot wire anemometer, laser Doppler anemometer, ultrasonic, vortex and cross correlation flow meters, and measurement of mass flow rate.",
+        "topics": [
+          "Hot-wire and laser Doppler anemometry",
+          "Ultrasonic, vortex and cross-correlation meters",
+          "Mass flow rate"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  "ICPC18": {
+    "title": "Control Systems - I",
+    "pdfPages": [
+      57,
+      58
+    ],
+    "prerequisite": "ICPC13",
+    "objectives": [
+      "CLO1 To introduce the concept of feedback control system.",
+      "CLO2 To impart knowledge in mathematical modeling of physical systems.",
+      "CLO3 To impart knowledge in characteristics and performance of feedback control system.",
+      "CLO4 To teach a variety of classical methods and techniques for analysis and design of control systems."
+    ],
+    "outcomes": [
+      "On completion of this course, the students will be able to,",
+      "CO1 Generate mathematical models of dynamic control system by applying differential equations.",
+      "CO2 Analyze and characterize the behavior of a control system in terms of different system, performanceparameters and assess system stability.",
+      "CO3 Evaluate and analyze system performance using frequency and transient response analysis.",
+      "CO4 Design and simulate control systems (linear feedback control systems, PID controller, and multivariable control systems), using control software, to achieve required stability, performance and robustness."
+    ],
+    "references": [
+      "1. Dorf, R.C., Bishop, R.H., Modern Control Systems, Prentice Hall, 13th Edition, 2016",
+      "2. Katsuhiko Ogata, Modern Control Engineering, PHI Learning Private Ltd, 5th Edition, 2017",
+      "3. Franklin, G.F., David Powell, J., Emami-Naeini, A., Feedback Control of Dynamic Systems, Prentice Hall, 8th Edition, 2018",
+      "4. M. Gopal, Control Systems: Principles and Design, Mc Graw Hill Publication,4th Edition, 2012",
+      "5. Nise, N.S., Control Systems Engineering, Wiley, 7th Edition, 2018",
+      "6. Golnaraghi, B.C. Kuo, Automatic Control Systems, 10th Edition, McGraw-Hill Education, 2018",
+      "7. Nagrath, M. Gopal, Control Systems Engineering, 6th Edition, New Age International Publishers, 2017",
+      "8. Anish Deb, Srimanti Roy Choudhury., Control System Analysis and Identification with MATLAB, Block Pulse and Related Orthogonal Functions., CRC Press 1st Edition, 2018",
+      "9. Graham C. Goodwin, Stefan F. Graebe, Mario E. Salgado., “Control System Design”, 13th Edition, Prentice Hall Publication. 2000",
+      "10. N Sivanandam and S N Deepa., Control Systems Engineering Using MATLAB, Vikas Publishing, 2nd Edition, 2018"
+    ],
+    "sections": [
+      {
+        "name": "System modelling",
+        "text": "Review of Systems, Mathematical Models – Differential Equations, Linear Approximations and Transfer Functions, Block Diagrams and Signal Flow Graphs",
+        "topics": [
+          "Review of systems",
+          "Differential equations and linear approximations",
+          "Transfer functions",
+          "Block diagrams and signal flow graphs"
+        ]
+      },
+      {
+        "name": "Feedback and stability",
+        "text": "Feedback Control System Characteristics, and Performance Specifications on transients and steady-state, Stability of Linear Feedback Systems – Routh-Hurwitz criterion.",
+        "topics": [
+          "Feedback characteristics",
+          "Transient and steady-state specifications",
+          "Routh–Hurwitz stability criterion"
+        ]
+      },
+      {
+        "name": "Root locus",
+        "text": "The Root Locus Method, Feedback Control System Analysis and Performance Specifications in Time- Domain, Design of Lead, Lag, and PID Controller using Root Locus.",
+        "topics": [
+          "Root locus method",
+          "Time-domain analysis and specifications",
+          "Lead, lag and PID design using root locus"
+        ]
+      },
+      {
+        "name": "Frequency response",
+        "text": "Frequency Response Methods, Nyquist’s Stability Criterion, Bode Plots, Performance Specifications in Frequency-Domain, Stability Margins.",
+        "topics": [
+          "Frequency response methods",
+          "Nyquist stability criterion",
+          "Bode plots",
+          "Frequency-domain specifications and stability margins"
+        ]
+      },
+      {
+        "name": "Controller design",
+        "text": "Design of Lead, Lag and PID controller in Frequency Domain.",
+        "topics": [
+          "Frequency-domain lead design",
+          "Frequency-domain lag design",
+          "Frequency-domain PID design"
+        ]
+      }
+    ],
+    "note": "The semester table and detail page disagree on credits. Use your registered credits."
+  },
+  "ICPC19-A": {
+    "title": "Product Design and Development - 1 (Theory)",
+    "pdfPages": [
+      59,
+      60
+    ],
+    "prerequisite": "--",
+    "objectives": [
+      "CLO1 To inculcate into the student the spirit of innovation and entrepreneurship.",
+      "CLO2 To make the students develop a marketable product on their own as a group by understanding the needs of the society and solving them using technical know-how.",
+      "CLO3 To make students learn the general concepts needed for new product development and simultaneously learning how to interact with the society and learn its needs.",
+      "CLO4 To expose students to the Entrepreneurship ecosystem in India and Intellectual Property rights"
+    ],
+    "outcomes": [
+      "On completion of this course, the students will be able to,",
+      "CO1 Carry out market surveys for new product development.",
+      "CO2 Understand and plan the entire cycle of new product design and development.",
+      "CO3 Understand the economics of product design and development .",
+      "CO4 Elaborate on various opportunities and funding sources for entrepreneurial ventures"
+    ],
+    "references": [
+      "1. Karl T. Ulrich and Steven D. Eppinger, Product Design and Development, 3rd Edition, Tata McGraw Hill. 2020",
+      "2. Robert D. Hisrich, Michael P Peters, and Dean A Shepherd, Entrepreneurship Sixth edition, Mc Graw Hill, 2002",
+      "3. Michael Grieves, Product Life Cycle Management, Tata McGraw Hill, 2006",
+      "4. G. B. Reddy, Intellectual Property Rights and the Law, Gogia Law Agency, 7th Edition, 2009",
+      "5. Baker, M. and Hart S. Product Strategy and Management. (2nd. Ed.) Edinburgh: Pearson Education, 2007"
+    ],
+    "sections": [
+      {
+        "name": "Product planning and design",
+        "text": "Introduction to product design – Product planning – Identifying customer needs – Project selection – Concept generation – Concept testing – Concept selection. Product specification – Product architecture – Industrial design – Robust design.",
+        "topics": [
+          "Product planning and customer needs",
+          "Project and concept selection",
+          "Concept generation and testing",
+          "Specifications and product architecture",
+          "Industrial and robust design"
+        ]
+      },
+      {
+        "name": "Development and manufacturing",
+        "text": "Product development economics –Design for manufacturing – Supply chain design – Intellectual property – Design for environment.",
+        "topics": [
+          "Development economics",
+          "Design for manufacturing",
+          "Supply chain design",
+          "Intellectual property and environmental design"
+        ]
+      },
+      {
+        "name": "Entrepreneurship",
+        "text": "Understanding the Entrepreneurship ecosystem in India – Policies, Regulations, Opportunities for Entrepreneurial ventures Intellectual property rights",
+        "topics": [
+          "Indian entrepreneurship ecosystem",
+          "Policies, regulations and opportunities",
+          "Intellectual property rights"
+        ]
+      },
+      {
+        "name": "Mentored fieldwork",
+        "text": "Interaction with public outside the campus- identifying customer needs- product selection based on customer needs- concept generation- concept testing. Identifying fabrication requirements- Identifying fabricators for the project- costing- financial model for the product development- finding outside finance for product development if possible - patent search for the product. During the Semester-IV, a faculty member from the department would be assigned as a Mentor (preferably an expert from industry can be co-opted as an External Mentor) for the student group to carry out the Product Design and Development activities.",
+        "topics": [
+          "Customer interviews and needs analysis",
+          "Product selection and concept testing",
+          "Fabrication needs and fabricator selection",
+          "Costing, financial model and potential funding",
+          "Patent search and mentor review"
+        ]
+      },
+      {
+        "name": "Summer follow-up",
+        "text": "Students shall actively get information about fabrication of their product prototype, especially if it involves fabrication units outside the campus. If they have decided on the final design, they may start work on their alpha prototypes.",
+        "topics": [
+          "Investigate prototype fabrication",
+          "Optional alpha prototype after finalising design"
+        ]
+      }
+    ],
+    "note": "Semester IV includes lectures and mentored practical work. • The theoretical component will be evaluated during Semester-IV. • The practical component will be evaluated at the end of Semester-V. The students are expected to pursue practical work related to fabrication of prototypes during the summer vacation."
+  },
+  "ICPE28": {
+    "title": "Measurement Data Analysis",
+    "pdfPages": [
+      126,
+      127
+    ],
+    "prerequisite": "--",
+    "objectives": [
+      "CLO1 To give basic information about measuring instruments",
+      "CLO2 To expose the students about the Statistical methods for estimating errors and uncertainties of realmeasurements:",
+      "CLO3 To introduce the fundamental techniques of measurement for data analysis",
+      "CLO4 To apply different measurement techniques that are performed in industry, commerce andexperimental research for determination of parameters"
+    ],
+    "outcomes": [
+      "On completion of this course, the students will be able to,",
+      "CO1 Estimate measurement inaccuracies.",
+      "CO2 Evaluate the measurement system based on its quality and cost.",
+      "CO3 Acquire both theoretical knowledge and practical skills in working with measurement data.",
+      "CO4 Design and conduct experiments to analyze and interpret the data and generate reports"
+    ],
+    "references": [
+      "1. Semyon G. Rabinovich, Measurement Errors and Uncertainties – Theory and Practice, SpringerPublication, 3rd Edition, 2010.",
+      "2. L. Kirkup, R. B. Frenkel, An Introduction to Uncertainty in Measurement: Using the GUM (Guideto the Expression of Uncertainty in Measurement), Cambridge University Press,2010",
+      "3. S.V. Gupta, Measurement Uncertainties: Physical Parameters and Calibration of Instruments,Springer, 2012.",
+      "4. Ernest O Doebelin and Dhanesh N Manik, Measurements systems Application and design, McGrawHill publication, 5th Edition, 2015.",
+      "5. Julius S. Bendat, Allan G. Piersol, Random Data: Analysis and Measurement Procedures, 4thEdition, Wiley, 2010.",
+      "6. Ifan Hughes and Thomas Hase, Measurements and Their Uncertainties: A Practical Guide toModern Error Analysis, Oxford University Press, 2010.",
+      "7. Patrick F. Dunn, Measurement, Data Analysis, and Sensor Fundamentals for Engineering andScience., CRC Press , 3rd Edition, 2019"
+    ],
+    "sections": [
+      {
+        "name": "Measurement fundamentals",
+        "text": "General information about measurements, measuring instruments and their properties.",
+        "topics": [
+          "Measurement principles",
+          "Instruments and their properties"
+        ]
+      },
+      {
+        "name": "Experimental statistics",
+        "text": "Statistical methods for Experimental Data Processing: Estimation of the parameters, Construction of confidence intervals, Methods for testing Hypotheses and sample homogeneity, Trends in applied statistics and experimental data processing.",
+        "topics": [
+          "Parameter estimation",
+          "Confidence intervals",
+          "Hypothesis and sample homogeneity tests",
+          "Applied statistics and data processing trends"
+        ]
+      },
+      {
+        "name": "Direct measurements",
+        "text": "Direct measurements: Method for calculating the errors and uncertainties, Methods for combining systematic and random errors.",
+        "topics": [
+          "Calculating errors and uncertainties",
+          "Combining systematic and random errors"
+        ]
+      },
+      {
+        "name": "Indirect measurements",
+        "text": "Indirect measurements: Correlation coefficient and its calculation, the method of reduction, method of transformation, errors and uncertainty of indirect measurement. Examples of measurements and measurement data processing.",
+        "topics": [
+          "Correlation coefficient",
+          "Reduction and transformation methods",
+          "Indirect error and uncertainty",
+          "Measurement data examples"
+        ]
+      },
+      {
+        "name": "Combined measurements",
+        "text": "Combined Measurements: Method of least squares, linearization of nonlinear conditional equations, and determination of the parameters in formulas from empirical data and construction of calibration curves. Combining the results of measurements. Calculation of the errors of measuring instruments.",
+        "topics": [
+          "Least squares",
+          "Linearising nonlinear conditional equations",
+          "Parameter fitting and calibration curves",
+          "Combining results and instrument errors"
+        ]
+      }
+    ],
+    "note": ""
+  },
+  "ICPE53": {
+    "title": "Numerical Methods",
+    "pdfPages": [
+      176,
+      177
+    ],
+    "prerequisite": "--",
+    "objectives": [
+      "CLO1 Numerical methods for Solving Linear Systems",
+      "CLO2 Numerical methods to solve equations of one variable as well as system of equationswith two variables.",
+      "CLO3 Interpolating Polynomials and best curve fitting methods for the given data.",
+      "CLO4 Numerical differentiation and integration",
+      "CLO5 Numerical solutions of Ordinary Differential Equations."
+    ],
+    "outcomes": [
+      "On completion of this course, the students will be able to,",
+      "CO1 Compute numerical solution of given system by direct and iterative methods.",
+      "CO2 Compute largest eigenvalue and its corresponding eigenvector of matrix A.",
+      "CO3 Interpolate function and approximate the function by polynomia and compute differentiation and integration",
+      "CO4 Compute numerical solution of ordinary differential equations by finite difference method."
+    ],
+    "references": [
+      "1. Jain, M.K., Iyengar, S.R. and Jain, R.K., Numerical Methods for Scientific and Engineering Computation, New Age International, 2019.",
+      "2. S.S. Sastry, Introductory methods of numerical Analysis, 4/e, Prentice Hall of India, New Delhi, 5th edition, 2012.",
+      "3. David Kincaid and Ward Cheney, Numerical Analysis, 3rd edition, American Mathematics Society, (Indian edition) –2012.",
+      "4. Gerald, C.F., and Wheatley, P.O., Applied Numerical Analysis, Addison-Wesley Publishing Company, 7th edition, 2007.",
+      "5. G Dahlquist and A Bjorke, Numerical Methods in Scientific Computing, vol. 1 SIAM,2008"
+    ],
+    "sections": [
+      {
+        "name": "Errors and nonlinear equations",
+        "text": "Digital representation of numbers, Finite precision arithmetic, Machine Precision, Measuring errors, convergence of iterative sequences, Taylor series, order notation. Nonlinear equations by bisection, secant and Newton methods, including two simultaneous equations. Order of convergence.",
+        "topics": [
+          "Digital representation and finite precision",
+          "Machine precision and error measurement",
+          "Iterative convergence, Taylor series and order notation",
+          "Bisection and secant methods",
+          "Newton’s method for one and two equations",
+          "Order of convergence"
+        ]
+      },
+      {
+        "name": "Linear systems and eigenvalues",
+        "text": "Solution of linear system of equations –Direct method: Gaussian elimination, Gauss-Jordan methods, LU Decomposition method-Crout’s method. Algorithm for tri-diagonal system, Iterative method: Jacobi and Gauss-Seidal’s method -Sufficient conditions for convergence - Eigen Value problems- Power method.",
+        "topics": [
+          "Gaussian elimination and Gauss–Jordan",
+          "LU decomposition and Crout’s method",
+          "Tridiagonal systems",
+          "Jacobi and Gauss–Seidel convergence",
+          "Power method for eigenvalues"
+        ]
+      },
+      {
+        "name": "Interpolation and fitting",
+        "text": "Interpolation: Lagrange’s method, Newton’s divided difference, forward and backward difference interpolation method. Least squares fitting of a curve to data-Polynomial curve fitting, exponential curve fitting to data.",
+        "topics": [
+          "Lagrange interpolation",
+          "Newton divided differences",
+          "Forward and backward differences",
+          "Polynomial and exponential least-squares fitting"
+        ]
+      },
+      {
+        "name": "Differentiation and integration",
+        "text": "Interpolation and finite-difference differentiation. Open and closed integration rules, trapezoidal, Simpson’s 1/3 and 3/8, midpoint and two-point rules. Adaptive Simpson integration, Gauss quadrature and integrals with infinite limits.",
+        "topics": [
+          "Interpolation and finite differences",
+          "Open and closed quadrature",
+          "Trapezoidal and Simpson’s 1/3 and 3/8 rules",
+          "Midpoint and two-point rules",
+          "Adaptive Simpson integration",
+          "Gauss quadrature and infinite limits"
+        ]
+      },
+      {
+        "name": "Ordinary differential equations",
+        "text": "Numerical solution of ordinary differential equations: Taylor’s series method, Single step method- Euler’s method, Euler’s modified method, Fourth order Runge-Kutta method. Fourth order R-K method for simultaneous equations and 2nd order ODE. Multi step methods:Milne’s and Adams method.",
+        "topics": [
+          "Taylor series method",
+          "Euler and modified Euler",
+          "Fourth-order Runge–Kutta",
+          "RK4 for simultaneous equations and second-order ODEs",
+          "Milne and Adams multistep methods"
+        ]
+      }
+    ],
+    "note": "Equations are summarised in the checklist. Refer to PDF page 176 for original notation."
+  },
+  "ICLR13": {
+    "title": "Sensors and Transducers Laboratory",
+    "pdfPages": [
+      80,
+      81
+    ],
+    "prerequisite": "ICPC14",
+    "objectives": [
+      "CLO1 To familiarize the students to the basic principles of various transducers.",
+      "CLO2 To impart knowledge in static and dynamic characteristics of sensors.",
+      "CLO3 To impart knowledge in the design of signal conditioning circuits for transducers.",
+      "CLO4 To study the characteristics of micro sensing devices"
+    ],
+    "outcomes": [
+      "On completion of this course, the students will be able to,",
+      "CO1 Analyze the static characteristics of different measurement systems",
+      "CO2 Design the signal conditioning circuits for transducers",
+      "CO3 Choose the appropriate measuring meter to avoid loading",
+      "CO4 Formulate the design specification of transducer for a given application"
+    ],
+    "references": [
+      "1. John P. Bentley, Principles of Measurement Systems, Pearson Education, 4th Edition, 2005.",
+      "2. Ernest O. Doebelin and Dhanesh N. Manik, Measurement Systems, McGraw Hill Education, 7th Edition, 2019."
+    ],
+    "sections": [
+      {
+        "name": "Experiments",
+        "topics": [
+          "Characteristics of (Resistive and Thermo-emf) temperature sensor",
+          "Characteristics of Piezoelectric measurement system",
+          "Measurement of displacement using LVDT",
+          "Characteristics of Hall effect sensor",
+          "Measurement of strain using strain gauges",
+          "Measurement of torque using Strain gauges",
+          "Measurement using proximity sensors",
+          "Characteristics of capacitive measurement systems",
+          "Loading effects of Potentiometer",
+          "Design of Opto-coupler using photoelectric transducers",
+          "Characteristics of Micro pressure and Micro accelerometer sensing device",
+          "Study of speed measuring devices and Gyroscope"
+        ],
+        "text": ""
+      }
+    ],
+    "note": ""
+  },
+  "ICLR14": {
+    "title": "Microprocessors and Microcontrollers Laboratory",
+    "pdfPages": [
+      82,
+      83
+    ],
+    "prerequisite": "ICPC16",
+    "objectives": [
+      "CLO1 To provide practical experience with 16bit/32bit microcontrollers / microprocessors",
+      "CLO2 To provide hands-on experience on constructing signal conditioning circuit for the given peripheral devices",
+      "CLO3 To enable the students to program, simulate and test various input output devices using a C language-based compiler.",
+      "CLO4 To provide a platform for the students to do multidisciplinary projects."
+    ],
+    "outcomes": [
+      "On completion of this course, the students will be able to,",
+      "CO1 Program microprocessor/ micro-controller using a C language-based compiler.",
+      "CO2 Understand the key concepts of embedded systems like IO, timers, interrupts, and interaction with peripheral devices",
+      "CO3 Design appropriate signal conditioning circuit for peripheral devices to prepare the data to processor",
+      "CO4 Design and develop embedded system for given applications"
+    ],
+    "references": [
+      "1. Kenneth J. Ayala, The 8051 Micro controller, Thomson Delmar Learning, 3rd Edition, 2004.",
+      "2. Andrew N. Sloss, Dominic Symes, and Chris Wright, ARM System Developer’s Guide: Designing and Optimizing System Software, Morgan Kaufmann Publishers, 2004.",
+      "3. Joseph Yiu, The Definitive guide to ARM Cortex-M3 and Cortex-M4 Processors PB, Elsevier India Pvt Ltd, 3rd Edition, 2014",
+      "4. John H. Davies, MSP430 microcontroller basics, Newnes, 1st Edition, 2008.",
+      "5. C.P. Ravikumar, MSP430 Microcontroller in Embedded system projects, Elite publishing house Pvt. Ltd., 2012."
+    ],
+    "sections": [
+      {
+        "name": "Experiments",
+        "topics": [
+          "Familiarization with the given micro-controller board and its assembler.",
+          "Basic I/O operations using switches, LEDs and LCD.",
+          "Programming exercises using interrupts and timers",
+          "ADC and DAC Interfacing.",
+          "I/O interfaces- parallel, Serial, SPI, I2C data Transmission.",
+          "Real time clock and memory interfacing with microcontroller",
+          "Interfacing microcontroller with stepper motor",
+          "Building microcontroller-based system for various applications"
+        ],
+        "text": ""
+      }
+    ],
+    "note": ""
+  },
+  "noc27-hs52": {
+    "title": "Education for Sustainable Development",
+    "instructor": "Prof. Atasi Mohanty",
+    "institute": "IIT Kharagpur",
+    "credits": 4,
+    "start": "2027-01-18",
+    "end": "2027-04-09",
+    "examRegistrationDeadline": "2027-02-12",
+    "examDate": "2027-04-16",
+    "source": "https://nptel.ac.in/courses/109105190?semester=jan2027&tab=lessons",
+    "prerequisite": "--",
+    "sections": [
+      {
+        "name": "Week 1 · Foundations",
+        "text": "",
+        "topics": [
+          "Explain what ESD means",
+          "Map the 17 UN goals"
+        ]
+      },
+      {
+        "name": "Week 2 · Access to education",
+        "text": "",
+        "topics": [
+          "Interpret Goal 4",
+          "Connect learning to sustainability"
+        ]
+      },
+      {
+        "name": "Week 3 · SDG 4.7",
+        "text": "",
+        "topics": [
+          "Apply target 4.7 to daily choices",
+          "Connect rights with learning"
+        ]
+      },
+      {
+        "name": "Week 4 · Citizenship",
+        "text": "",
+        "topics": [
+          "Examine gender equity",
+          "Explore nonviolent conflict resolution",
+          "Define global citizenship"
+        ]
+      },
+      {
+        "name": "Week 5 · Skills and diversity",
+        "text": "",
+        "topics": [
+          "Connect cultural diversity with development",
+          "Relate target 4.4 to vocational training"
+        ]
+      },
+      {
+        "name": "Week 6 · Work",
+        "text": "",
+        "topics": [
+          "Identify capabilities for decent work",
+          "Evaluate sustainable enterprise"
+        ]
+      },
+      {
+        "name": "Week 7 · Inclusion",
+        "text": "",
+        "topics": [
+          "Promote psychological wellbeing",
+          "Link inclusive learning to social change"
+        ]
+      },
+      {
+        "name": "Week 8 · Social change",
+        "text": "",
+        "topics": [
+          "Trace impacts of production and consumption",
+          "Discuss justice and peace"
+        ]
+      },
+      {
+        "name": "Week 9 · Communities",
+        "text": "",
+        "topics": [
+          "Plan for sustainable cities",
+          "Assess community health practices"
+        ]
+      },
+      {
+        "name": "Week 10 · Teaching",
+        "text": "",
+        "topics": [
+          "Explore international partnerships",
+          "Review policy and curriculum",
+          "Apply digital teaching tools"
+        ]
+      },
+      {
+        "name": "Week 11 · Research",
+        "text": "",
+        "topics": [
+          "Connect research with public benefit",
+          "Understand education management"
+        ]
+      },
+      {
+        "name": "Week 12 · Guest session",
+        "text": "",
+        "topics": [
+          "Review the visiting international lecturer’s presentation"
+        ]
+      }
+    ],
+    "references": [
+      "UNESCO · Issues and trends in education for sustainable development",
+      "Blue Dot · Digital pedagogy for building peaceful and sustainable societies",
+      "Sustainability · Entrepreneurship education special issue"
+    ],
+    "note": "Study prompts adapted from the January 2027 NPTEL outline. Assignment deadlines and grading rules require confirmation."
+  }
+}

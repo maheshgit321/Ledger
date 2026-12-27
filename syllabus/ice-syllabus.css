@@ -1,0 +1,145 @@
+.ice-outline {
+  color: inherit;
+  line-height: 1.5;
+  margin-block: 20px;
+  overflow-wrap: anywhere;
+}
+.ice-outline .ice-meta,
+.ice-outline summary span,
+.ice-outline small {
+  font:
+    500 12px LedgerMono,
+    monospace;
+  color: var(--ink, #164bb8);
+}
+.ice-outline h2 {
+  margin: 6px 0;
+  font:
+    600 25px LedgerSpace,
+    sans-serif;
+  letter-spacing: -0.04em;
+}
+.ice-outline p {
+  font-size: 14px;
+  margin: 10px 0;
+}
+.ice-outline details {
+  border-top: 1px solid var(--line, #b3c4d3);
+  padding: 0;
+  margin: 0;
+}
+.ice-outline summary {
+  cursor: pointer;
+  padding: 13px 0;
+  font-weight: 600;
+  min-height: 44px;
+}
+.ice-outline summary span {
+  float: right;
+  margin: 4px 0 0 8px;
+}
+.ice-outline .ice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+.ice-outline .ice-actions button {
+  min-height: 44px;
+}
+.ice-outline ol {
+  padding-left: 24px;
+}
+.ice-outline li {
+  padding: 5px 0;
+}
+.ice-outline small {
+  margin-left: 6px;
+}
+.ice-jumps button,
+.ice-dates {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.ice-dates {
+  margin-top: 10px;
+}
+.ice-outline,
+.ice-tracker {
+  max-width: 84ch;
+}
+.ice-outline summary,
+.ice-tracker summary {
+  font-family: LedgerGeist, sans-serif;
+  background: transparent;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.ice-outline summary:hover,
+.ice-tracker summary:hover {
+  background: var(--blue);
+}
+.ice-tracker {
+  margin-block: 20px;
+  overflow-wrap: anywhere;
+}
+.ice-unit {
+  border-top: 1px solid var(--line);
+}
+.ice-unit > summary {
+  padding: 12px 0;
+}
+.ice-unit > summary span {
+  font: var(--mono);
+  white-space: nowrap;
+  margin-inline-start: 8px;
+}
+.ice-topic {
+  padding: 10px 0 6px;
+  border-top: 1px dashed var(--line);
+}
+.ice-progress {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.ice-progress b {
+  flex: 1 1 240px;
+  min-width: 0;
+  font-weight: 500;
+}
+.ice-fields > summary {
+  padding: 8px 0;
+  font: var(--mono);
+}
+.ice-fields textarea {
+  min-height: 75px;
+}
+.ice-tracker > button {
+  margin-top: 12px;
+}
+#course-syllabus,
+#course-vault,
+#study-tracker,
+#course-fields,
+#course-actions {
+  scroll-margin-top: 16px;
+}
+@media (max-width: 520px) {
+  .ice-progress b {
+    flex-basis: 100%;
+  }
+  .ice-outline summary span {
+    float: none;
+    white-space: nowrap;
+  }
+  .ice-outline label {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
